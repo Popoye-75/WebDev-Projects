@@ -1,0 +1,73 @@
+@use "variable" as v;
+@use "repeat" as f;
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 10px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background: v.$bg-body-primary;
+
+    .wrapper {
+        // height: 50vh;
+        @include f.flex(space-between,flex-start,column,5rem);
+        background: v.$bg-calc-primary;
+        
+        h1 {
+            margin: 0;
+            color: v.$primary-color;
+            font-size: v.$heading-font;
+            padding-inline-start: 2rem;
+            font-weight: v.$heading-font-wt;
+        }
+    }
+}
+
+// Start from here //
+.calc-body {
+    // width: 100%;
+    // max-width: 47rem;
+    padding: 1rem;
+    background: rgb(152, 151, 151);
+    border-radius: v.$calc-body-radi;
+    @include f.flex-justify(center,space-between,column,2rem);
+  
+    .btn-section{
+        @include f.grid(center,auto,1fr 1fr,0.4rem);
+        background: blueviolet;
+    }
+    .result{
+        width: 98%;
+        text-align: right;
+        background: blue;
+        margin-inline: auto;
+        padding-inline: 1.5rem;
+        color: v.$primary-color;
+        font-size: v.$display-font;
+        font-family:v.$display-family;
+    }
+    .special-btns{
+        @include f.grid-btns(center,1,1,0.5rem);
+        grid-template-columns: repeat(3,auto);
+    }
+    .operator-btns{
+        // @include f.grid-btns(center,2span/1,0,0.5rem);
+        // grid-template-columns: auto;
+        // grid-template-rows: auto;
+    }
+    .number-btns{
+        // background: blue;
+        @include f.grid-btns(center,1 ,2,0.5rem);
+        grid-template-columns:repeat(3,auto);
+    }
+    .scientific-btns{
+        display:none;
+    }
+}

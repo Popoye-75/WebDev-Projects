@@ -1,0 +1,31 @@
+@mixin flex($justify, $align, $flex-dir, $gap) {
+    gap: $gap;
+    display: flex;
+    align-items: $align;
+    flex-direction: $flex-dir;
+    justify-content: $justify;
+}
+
+@mixin flex-justify($align, $justify, $flex-dir, $gap) {
+    gap: $gap;
+    display: flex;
+    flex-direction: column;
+    align-self: $align;
+    justify-content: $justify;
+}
+
+@mixin grid($place-item, $grid-row-tem, $grid-col-tem, $gap) {
+    gap: $gap;
+    display: grid;
+    place-items: $place-item;
+    grid-template-rows: $grid-row-tem;
+    grid-template-columns: $grid-col-tem;
+}
+
+@mixin grid-btns($place-items, $grid-col, $grid-row, $gap) {
+    display: grid;
+    place-items: $place-items;
+    grid-column: $grid-col;
+    grid-row: $grid-row;
+    gap: $gap;
+}

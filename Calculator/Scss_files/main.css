@@ -1,0 +1,84 @@
+/* Background Colors */
+/* Font Colors */
+/* Font Size */
+/* Font Weight */
+/* Font Style & Family */
+/* Bottons Colors */
+/* Border */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 10px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  background: grey;
+}
+body .wrapper {
+  gap: 5rem;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  justify-content: space-between;
+  background: black;
+}
+body .wrapper h1 {
+  margin: 0;
+  color: white;
+  font-size: 6rem;
+  padding-inline-start: 2rem;
+  font-weight: 700;
+}
+
+.calc-body {
+  padding: 1rem;
+  background: rgb(152, 151, 151);
+  border-radius: 3rem;
+  gap: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-self: center;
+  justify-content: space-between;
+}
+.calc-body .btn-section {
+  gap: 0.4rem;
+  display: grid;
+  place-items: center;
+  grid-template-rows: auto;
+  grid-template-columns: 1fr 1fr;
+  background: blueviolet;
+}
+.calc-body .result {
+  width: 98%;
+  text-align: right;
+  background: blue;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+  color: white;
+  font-size: 5rem;
+  font-family: sans-serif;
+}
+.calc-body .special-btns {
+  display: grid;
+  place-items: center;
+  grid-column: 1;
+  grid-row: 1;
+  gap: 0.5rem;
+  grid-template-columns: repeat(3, auto);
+}
+.calc-body .number-btns {
+  display: grid;
+  place-items: center;
+  grid-column: 1;
+  grid-row: 2;
+  gap: 0.5rem;
+  grid-template-columns: repeat(3, auto);
+}
+.calc-body .scientific-btns {
+  display: none;
+}/*# sourceMappingURL=main.css.map */

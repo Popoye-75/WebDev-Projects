@@ -4,44 +4,77 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-     <link rel="stylesheet" href="path/to/compiled-style.css">   
+    <link rel="stylesheet" href="./Scss_files/main.css">
     <title>Web Page Calculator</title>
+    <!-- <script src="script.js" defer></script> -->
 </head>
 
 <body>
     <section class="wrapper">
         <h1>Calculator</h1>
         <div class="calc-body">
-            <output class="screen">0</output>
-            <div class="btn-sec">
-                <div class="btn">
-                    <div class="num-btn">
-                        <button>(</button>
-                        <button>)</button>
-                        <button class="delete">Del</button>
-                        <button class="all-clear">AC</button>
-                        <button>7</button>
-                        <button>8</button>
-                        <button>9</button>
-                        <button>/</button>
-                        <button>4</button>
-                        <button>5</button>
-                        <button>6</button>
-                        <button>x</button>
-                        <button>1</button>
-                        <button>2</button>
-                        <button>3</button>
-                        <button>-</button>
-                        <button>0</button>
-                        <button>.</button>
-                        <button>=</button>
-                        <button>+</button>
-                    </div>
+            <output id="screen" class="result">0</output>
+            <div class="btn-section">
+                <div class="special-btns">
+                    <button type="button" class="delete">&#x232B;</button>
+                    <button type="button" class="clear">C</button>
+                    <button type="button" class="percent">%</button>
+                </div>
+                <div class="operator-btns">
+                    <button type="button">&divide;</button>
+                    <button type="button">x</button>
+                    <button type="button">-</button>
+                    <button type="button">+</button>
+                    <button type="button" class="equal">=</button>
+                </div>
+                <div class="scientific-btns">
+                    <button type="button">(</button>
+                    <button type="button">)</button>
+                    <button type="button">mc</button>
+                    <button type="button">m+</button>
+                    <button type="button">m-</button>
+                    <button type="button">mr</button>
+                    <button type="button">Rand</button>
+                    <button type="button">sin</button>
+                    <button type="button">cos</button>
+                    <button type="button">tan</button>
+                    <button type="button">e</button>
+                    <button type="button">EE</button>
+                    <button type="button">ln</button>
+                    <button type="button">sinh</button>
+                    <button type="button">cosh</button>
+                    <button type="button">tanh</button>
+                    <button type="button">&pi;</button>
+                    <button type="button">Rad</button>
+                    <button type="button">x!</button>
+                    <button type="button">2<sup>nd</sup></button>
+                    <button type="button">x<sup>2</sup></button>
+                    <button type="button">x<sup>3</sup></button>
+                    <button type="button">x<sup>y</sup></button>
+                    <button type="button">e<sup>x</sup></button>
+                    <button type="button">10<sup>x</sup></button>
+                    <button type="button">log<sub>10</sub></button>
+                    <button type="button"><sup>2</sup>&radic;x</button>
+                    <button type="button"><sup>3</sup>&radic;x</button>
+                    <button type="button"><sup>y</sup>&radic;x</button>
+                    <button type="button">1/x</button>
+                </div>
+                <div class="number-btns">
+                    <button type="button">7</button>
+                    <button type="button">8</button>
+                    <button type="button">9</button>
+                    <button type="button">4</button>
+                    <button type="button">5</button>
+                    <button type="button">6</button>
+                    <button type="button">1</button>
+                    <button type="button">2</button>
+                    <button type="button">3</button>
+                    <button type="button">+/-</button>
+                    <button type="button">0</button>
+                    <button type="button">.</button>
                 </div>
             </div>
         </div>
-
     </section>
 </body>
 
