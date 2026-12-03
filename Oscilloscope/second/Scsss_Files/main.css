@@ -1,0 +1,118 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 10px;
+}
+
+body {
+  margin: 0;
+  background: darksalmon;
+}
+
+.grid-container div {
+  padding: 1rem;
+  background: lightblue;
+  border-radius: 1rem;
+  border: 0.2rem solid black;
+}
+
+.grid-container {
+  gap: 0.5rem;
+  display: grid;
+  padding: 0.5rem;
+  grid-template-areas: "header header header" "menu content side" "footer footer footer";
+  grid-template-columns: 1fr 3fr 1fr;
+}
+
+div.header-content {
+  grid-area: header;
+  text-align: center;
+}
+
+div.menu-content {
+  grid-area: menu;
+  text-align: center;
+}
+
+div.main-content {
+  grid-area: content;
+  text-align: center;
+}
+
+div.side-content {
+  grid-area: side;
+  text-align: center;
+}
+
+div.footer-content {
+  grid-area: footer;
+  text-align: center;
+}
+
+/*
+@media (max-width: 20rem) {
+    .grid-container {
+        grid-template-areas: "header"
+            "menu" "content" "side"
+            "footer";
+        grid-template-columns: 1fr;
+    }
+
+    // .grid-container
+    div.header-content {
+        grid-area: header;
+        text-align: center;
+    }
+
+    // .grid-container
+    div.menu-content {
+        grid-area: menu;
+        text-align: center;
+    }
+
+    // .grid-container 
+    div.main-content {
+        grid-area: content;
+        text-align: center;
+    }
+
+    div.side-content {
+        grid-area: side;
+        text-align: center;
+    }
+
+    // .grid-container
+    div.footer-content {
+        grid-area: footer;
+        text-align: center;
+    }
+}
+*/
+@media (max-width: 20rem) {
+  .grid-container {
+    grid-template-areas: "header header" "menu" "content" "footer" "side";
+    grid-template-columns: 1fr 3fr;
+  }
+  div.header-content {
+    grid-area: header;
+    text-align: center;
+  }
+  div.menu-content {
+    grid-area: menu;
+    text-align: center;
+  }
+  div.main-content {
+    grid-area: content;
+    text-align: center;
+  }
+  div.side-content {
+    grid-area: side;
+    text-align: center;
+  }
+  div.footer-content {
+    grid-area: footer;
+    text-align: center;
+  }
+}/*# sourceMappingURL=main.css.map */
