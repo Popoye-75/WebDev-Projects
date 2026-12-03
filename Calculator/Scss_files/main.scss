@@ -1,0 +1,92 @@
+@use "variable" as v;
+@use "repeat" as f;
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 10px;
+}
+
+body {
+    margin: 0;
+    background: v.$bg-body-primary;
+
+    .wrapper {
+        @include f.flex(space-between,flex-start,column,5rem);
+        background: v.$bg-calc-primary;
+        
+        h1 {
+            margin: 0;
+            color: v.$primary-color;
+            font-size: v.$heading-font;
+            padding-inline-start: 2rem;
+            font-weight: v.$heading-font-wt;
+        }
+    }
+}
+
+// Start from here //
+.calc-body {
+    width: 100%;
+    min-width: 37rem;
+    padding: 1rem;
+    max-width: 33rem;
+    background: rgb(125, 56, 56);
+    border-radius: v.$calc-body-radi;
+    @include f.flex-justify(center,space-between,column,2rem);
+  
+     .result{
+        width: 98%;
+        text-align: right;
+        padding-inline: 1.5rem;
+        color: v.$primary-color;
+        font-size: v.$display-font;
+        font-family:v.$display-family;
+    }
+
+    .btn-section{
+        // @include f.grid(center,auto,1fr 1fr,0.4rem);
+        width: 100%;
+        display: grid;
+        gap: 0.8rem;
+        grid-template-columns: repeat(2,1fr);
+        // grid-template-rows: 1fr;
+        button{
+            border: none;
+            padding: 2rem;
+            cursor: pointer;
+            font-size: v.$btn-font;
+            color: v.$primary-color;
+            background: v.$nums-color;
+            border-radius: v.$button-border-radi;
+        }
+    }
+    .special-btns{
+        // @include f.grid-btns(center,1fr,1fr,0.5rem);
+        display: grid;
+        grid-template-rows: auto;
+        grid-template-columns: auto;
+    }
+    .operator-btns{
+        // @include f.grid-btns(center,2,1fr,0.5rem);
+        // grid-row: 1/span 2;
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-row: 1 /span 2;
+        grid-column: 1fr;
+        // grid-row: 4 /12;
+    }
+    .number-btns{
+        // background: blue;
+        // @include f.grid-btns(center,1fr,2fr,0.5rem);
+        // grid-template-columns:repeat(3,auto);
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+
+    }
+    .scientific-btns{
+        display:none;
+    }
+}
