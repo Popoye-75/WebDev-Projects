@@ -1,0 +1,164 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 10px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: black;
+}
+
+.head-section {
+  width: 100%;
+  min-height: 6.5rem;
+  position: relative;
+  padding-inline: 2rem;
+  gap: 0rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 0.2rem solid rgb(226, 213, 213);
+}
+
+.left-section {
+  gap: 0rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.code-sec {
+  color: white;
+  font-size: 2.5rem;
+  text-decoration: none;
+  gap: 0.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.code-logo {
+  width: 2.5rem;
+  height: 2.5rem;
+  color: rgb(107, 88, 220);
+}
+
+.navbar {
+  padding-inline: 0.8rem;
+  gap: 0rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navlinks {
+  list-style-type: none;
+  gap: 0.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.links {
+  color: white;
+  padding: 0.8rem;
+  font-size: 1.8rem;
+  white-space: nowrap;
+  border-radius: 0.4rem;
+  text-decoration: none;
+  gap: 0.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.links .home-logo {
+  color: rgb(146, 208, 237);
+}
+.links {
+  transition: background 1s ease-in-out;
+}
+
+.links:hover {
+  background: rgba(75, 186, 245, 0.253);
+}
+
+.svgs {
+  width: 2rem;
+  height: 2rem;
+  display: block;
+}
+
+.right-section {
+  gap: 0.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.srch-cont-btn {
+  gap: 0.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.srch-cont-btn button {
+  border: none;
+  cursor: pointer;
+  padding: 0.2rem;
+  border-radius: 0.5rem;
+  background: rgb(255, 255, 255);
+}
+
+.pro-logo {
+  gap: 0.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.pro-logo .user-logo {
+  width: 4.5rem;
+  height: 4.5rem;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 50%;
+  border: 0.2rem solid blueviolet;
+}
+.pro-logo .user-name {
+  color: white;
+  font-size: 1.8rem;
+}
+.pro-logo .down-arr {
+  width: 1.2rem;
+  height: 1.2rem;
+  transform: rotate(90deg);
+  color: white;
+  cursor: pointer;
+}
+
+@media (max-width: 1200px) {
+  .head-section {
+    display: grid;
+    grid-template-rows: auto;
+    padding-block-start: 0.8rem;
+    grid-template-columns: repeat(12, 1fr);
+  }
+  .left-section {
+    grid-row: 1;
+    grid-column: 1/span 6;
+    justify-content: flex-start;
+  }
+  .navbar {
+    grid-row: 2;
+    grid-column: 1/-1;
+    justify-content: center;
+  }
+  .right-section {
+    grid-row: 1;
+    grid-column: 7/span 6;
+    justify-content: flex-end;
+  }
+}/*# sourceMappingURL=main.css.map */
