@@ -1,0 +1,6 @@
+@mixin flexBox($justify,$align,$gap){
+    gap: $gap;
+    display: flex;
+    align-items: $align;
+    justify-content: $justify;
+}
