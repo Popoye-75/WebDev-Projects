@@ -1,0 +1,476 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 10px;
+}
+
+body {
+  margin: 0;
+  background-color: rgb(0, 19, 48);
+}
+
+.head-section {
+  width: 100%;
+  min-height: 6rem;
+  position: relative;
+  padding-inline: 2rem;
+  gap: 0rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 0.1rem solid rgb(75, 73, 73);
+}
+
+.left-section {
+  gap: 0rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.code-sec {
+  color: white;
+  font-size: 1.8rem;
+  font-weight: 600;
+  text-decoration: none;
+  gap: 0.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.code-logo {
+  width: 2.5rem;
+  height: 2.5rem;
+  color: rgb(35, 81, 246);
+}
+
+/* visible when media query active */
+.burger-logo {
+  width: 2.5rem;
+  display: none;
+  color: white;
+  height: 2.5rem;
+}
+
+.navbar {
+  padding-inline: 0.8rem;
+  gap: 0rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navlinks {
+  padding: 0;
+  list-style-type: none;
+  gap: 0.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.links {
+  display: block;
+  padding: 0.8rem;
+  font-size: 1.6rem;
+  white-space: nowrap;
+  border-radius: 0.4rem;
+  text-decoration: none;
+  color: rgb(199, 195, 195);
+  border: 0.2rem solid transparent;
+  gap: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 1s, color 1.5s ease-in-out;
+}
+
+.svgs {
+  width: 2rem;
+  height: 2rem;
+  display: block;
+  cursor: pointer;
+  color: rgb(199, 195, 195);
+  transition: color 1s ease-in-out;
+}
+
+.links:hover {
+  color: white;
+  background: rgba(91, 172, 223, 0.222);
+}
+
+.links:hover .svgs {
+  color: rgb(32, 108, 237);
+}
+
+.right-section {
+  position: relative;
+  gap: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.srch-cont-btn {
+  gap: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.srch-cont-btn .theme-btn,
+.srch-cont-btn .search-btn {
+  cursor: pointer;
+  padding: 0.2rem;
+  border-radius: 0.5rem;
+  color: rgb(199, 195, 195);
+  background: rgba(255, 255, 255, 0.027);
+  border: 0.1rem solid rgba(0, 110, 255, 0.757);
+}
+.srch-cont-btn .search-btn {
+  position: relative;
+  /* change the position*/
+}
+
+.find {
+  top: 80%;
+  right: 20%;
+  position: absolute;
+  transform: translate(-65%, 80%);
+}
+.find input {
+  display: none;
+  position: relative;
+  border-radius: 0.8rem;
+  padding-block: 0.6rem;
+  padding-inline: 0.8rem;
+}
+
+.pro-logo {
+  gap: 0.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.pro-logo .user-logo {
+  width: 4rem;
+  height: 4rem;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 50%;
+  border: 0.1rem solid cyan;
+}
+.pro-logo .user-name {
+  color: white;
+  font-size: 1.5rem;
+  white-space: nowrap;
+}
+.pro-logo .down-arr {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.grid-container {
+  gap: 1rem;
+  color: white;
+  display: grid;
+  padding-inline: 2rem;
+  grid-template-rows: auto;
+  grid-template-columns: repeat(12, 1fr);
+}
+
+.dashboard {
+  grid-row: 1;
+  padding: 1.8rem;
+  border-radius: 0.5rem;
+  grid-column: 1/span 8;
+  border: 0.2rem solid rgb(220, 205, 205);
+  gap: 0rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-sec {
+  gap: 0rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.logo-sec img {
+  width: 15rem;
+  height: 15rem;
+  border: 0.3rem solid cyan;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 50%;
+}
+
+.skills {
+  grid-row: 2;
+  padding: 1.8rem;
+  grid-column: 1/span 8;
+  border-radius: 0.5rem;
+  border: 0.2rem solid rgb(233, 218, 218);
+}
+
+/* Start from here*/
+.sidebar {
+  padding-block-start: 1.5rem;
+  grid-row: 1/span 2;
+  grid-column: 9/span 4;
+  border-radius: 0.5rem;
+  flex-direction: column;
+  gap: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.sidebar h3 {
+  margin: 0;
+  font-size: 2rem;
+  white-space: nowrap;
+}
+.sidebar .overView {
+  flex: 1;
+  padding-inline: 2rem;
+  padding-block-start: 1.5rem;
+  align-self: stretch;
+  border-radius: 1rem;
+  flex-direction: column;
+  border: 0.2rem solid coral;
+  gap: 0rem;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.sidebar .overView .icons {
+  width: 2rem;
+  height: 2rem;
+  color: currentColor;
+}
+.sidebar .graphs {
+  padding: 0.8rem;
+  align-self: stretch;
+  border-radius: 0.5rem;
+  flex-direction: column;
+  border: 0.2rem solid coral;
+  gap: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.sidebar .graphs .graph-area {
+  gap: 1.2rem;
+  display: grid;
+  grid-template-rows: auto;
+  grid-template-columns: repeat(12, 1fr);
+}
+.sidebar .graphs .circle {
+  padding: 1rem;
+  text-align: center;
+  font-size: 1.6rem;
+  border: 0.2rem solid cyan;
+}
+.sidebar .journey {
+  padding: 0.8rem;
+  align-self: stretch;
+  border-radius: 0.5rem;
+  flex-direction: column;
+  border: 0.2rem solid coral;
+  gap: 0rem;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.viewSkills {
+  padding: 0;
+  align-self: stretch;
+  list-style-type: none;
+  flex-direction: column;
+  gap: 0rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.viewSkills li {
+  font-size: 1.4rem;
+  align-self: stretch;
+  padding-block: 0.8rem;
+  padding-inline: 0.5rem;
+  border-bottom: 0.2rem solid rgb(215, 205, 205);
+  gap: 0rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.viewSkills li:last-child {
+  border-bottom: none;
+}
+
+.description span:first-child {
+  padding: 0.4rem;
+  border-radius: 0.5rem;
+  background: blue;
+}
+.description {
+  gap: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.graph-head,
+.journey-head {
+  align-self: stretch;
+  gap: 0rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.graph-head span,
+.journey-head span {
+  gap: 0.5rem;
+  font-size: 1.6rem;
+  white-space: nowrap;
+  align-items: center;
+  display: inline-flex;
+  cursor: pointer;
+  color: white;
+}
+.graph-head .arr-logo,
+.journey-head .arr-logo {
+  width: 1.8rem;
+  height: 1.8rem;
+  color: currentColor;
+}
+
+/* End from here */
+.c1,
+.c2,
+.c3 {
+  grid-row: 1;
+}
+
+.c4,
+.c5,
+.c6 {
+  grid-row: 2;
+}
+
+.c7,
+.c8,
+.c9 {
+  grid-row: 3;
+}
+
+.c1,
+.c4,
+.c7 {
+  grid-column: 1/span 4;
+}
+
+.c2,
+.c5,
+.c8 {
+  grid-column: 5/span 4;
+}
+
+.c3,
+.c6,
+.c9 {
+  grid-column: 9/span 4;
+}
+
+/* Media query for tablet */
+@media (max-width: 768px) {
+  .head-section {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    padding-block-start: 0.8rem;
+  }
+  .left-section {
+    flex-shrink: 0;
+    flex-basis: 50%;
+    margin-right: auto;
+  }
+  .navbar {
+    flex: 1;
+    order: 3;
+  }
+  .right-section {
+    flex-shrink: 0;
+    flex-basis: 50%;
+  }
+}
+/* Media query for mobile */
+@media (max-width: 610px) {
+  .head-section {
+    border: none;
+  }
+  .navbar {
+    align-items: flex-end;
+    flex-direction: column;
+  }
+  .right-section,
+  .navlinks,
+  .svgs {
+    display: none;
+  }
+  .navlinks {
+    top: 50%;
+    left: 50%;
+    width: 96%;
+    gap: 0.5rem;
+    position: absolute;
+    padding-block: 0.8rem;
+    border-radius: 0.8rem;
+    flex-direction: column;
+    transform: translate(-50%, 7%);
+    background-color: rgb(30, 50, 130);
+  }
+  .navlinks li {
+    width: 90%;
+  }
+  li:hover a {
+    width: 100%;
+    cursor: pointer;
+    border: 0.2rem solid white;
+  }
+  .burger-logo {
+    display: block;
+  }
+}
+/* Don't touch this media query */
+/*
+@media(max-width: 768px) {
+    .head-section {
+        display: grid;
+        grid-template-rows: auto;
+        // place-items: space-between;
+        padding-block-start: 0.8rem;
+        grid-template-columns: repeat(12, 1fr);
+    }
+
+    .left-section {
+        grid-row: 1;
+        grid-column: 1/span 6;
+        justify-content: flex-start;
+    }
+
+    .navbar {
+        grid-row: 2;
+        grid-column: 1/-1;
+        justify-content: center;
+    }
+
+    .right-section {
+        grid-row: 1;
+        grid-column: 7/span 6;
+        justify-content: flex-end;
+    }
+}
+*//*# sourceMappingURL=main.css.map */

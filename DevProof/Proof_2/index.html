@@ -5,7 +5,8 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="./ScssFiles/main.css">
+    <script src="script.js" defer></script>
     <title>DevProof</title>
 </head>
 
@@ -25,7 +26,11 @@
             </div>
             <!-- Navigation section -->
             <nav class="navbar">
-                <ul class="navlinks">
+                <svg id="burger" aria-label="hamburger" class="burger-logo">
+                    <use href="./Asset/sprite.svg#burger-icon"></use>
+                </svg>
+                <!-- Remove the id after completion -->
+                <ul id="navmenu" class="navlinks">
                     <li>
                         <a class="links" href="#">
                             <svg aria-hidden="true" class="svgs home-logo">
@@ -37,15 +42,15 @@
                     <li>
                         <a class="links" href="#">
                             <svg class="svgs home-logo">
-                                <use href="./Asset/sprite.svg#home-icon"></use>
+                                <use href="./Asset/sprite.svg#skill-icon"></use>
                             </svg>
                             <span>Skills</span>
                         </a>
                     </li>
                     <li>
                         <a class="links" href="#">
-                            <svg class="svgs home-logo">
-                                <use href="./Asset/sprite.svg#home-icon"></use>
+                            <svg class="svgs project-logo">
+                                <use href="./Asset/sprite.svg#project-icon"></use>
                             </svg>
                             <span>Projects</span>
                         </a>
@@ -53,7 +58,7 @@
                     <li>
                         <a class="links" href="#">
                             <svg class="svgs home-logo">
-                                <use href="./Asset/sprite.svg#half-rarr-icon"></use>
+                                <use href="./Asset/sprite.svg#journey-icon"></use>
                             </svg>
                             <span>Journey</span>
                         </a>
@@ -61,7 +66,7 @@
                     <li>
                         <a class="links" href="#">
                             <svg class="svgs home-logo">
-                                <use href="./Asset/sprite.svg#arrow-icon"></use>
+                                <use href="./Asset/sprite.svg#code-icon"></use>
                             </svg>
                             <span>Explore API</span>
                         </a>
@@ -69,9 +74,9 @@
                     <li>
                         <a class="links" href="#">
                             <svg class="svgs home-logo">
-                                <use href="./Asset/sprite.svg#skill-icon"></use>
+                                <use href="./Asset/sprite.svg#contact-icon"></use>
                             </svg>
-                             <span>Contact</span>
+                            <span>Contact</span>
                         </a>
                     </li>
                 </ul>
@@ -79,14 +84,17 @@
             <!-- Right profile section  -->
             <div class="right-section">
                 <div class="srch-cont-btn">
-                    <button aria-label="search">
+                    <form class="find" action="#">
+                        <input type="text">
+                    </form>
+                    <button class="search-btn" aria-label="search">
                         <svg aria-hidden="true" class="svgs search-logo">
                             <use href="./Asset/sprite.svg#search-icon"></use>
                         </svg>
                     </button>
-                    <button aria-label="theme">
-                        <svg aria-hidden="true" class="svgs search-logo">
-                            <use href="./Asset/sprite.svg#search-icon"></use>
+                    <button class="theme-btn" aria-label="theme">
+                        <svg aria-hidden="true" class="svgs theme-logo">
+                            <use href="./Asset/sprite.svg#theme-icon"></use>
                         </svg>
                     </button>
                 </div>
@@ -94,15 +102,164 @@
                 <div class="pro-logo">
                     <img class="user-logo" src="./Asset/profile.jpeg" alt="profile-logo">
                     <span class="user-name">Mohd Kashif</span>
-                    <svg aria-hidden="true" class="down-arr">
-                        <use href="./Asset/sprite.svg#half-rarr-icon"></use>
+                    <svg aria-hidden="true" class="svgs down-arr">
+                        <use href="./Asset/sprite.svg#down-icon"></use>
                     </svg>
                 </div>
             </div>
         </header>
 
-        <div class="grid-container">
-         </div>
+        <main class="grid-container">
+            <section class="dashboard">
+                <div class="user-info"> 
+                    <span>Hello, I'm</span>
+                    <h1>Mohd Kashif</h1>
+                    <span>Full Stack Developer | Backend Developer | Problem Solver</span>
+                    <p>I build scalable web applications and love working with modern technologies. Here you can explore my skills, projects,learning journey and the proof behing everything.</p>
+                    <div class="btn-section">
+                        <button>Explore My Profile </button>
+                        <button>Explore API</button>
+                    </div>
+                </div>
+                <div class="logo-sec">
+                    <img src="./Asset/profile.jpeg" alt="logo">
+                    <pre >
+                        Code
+                        Build
+                        Improve
+                        Repeat
+                    </pre>
+                </div>
+            </section>
+
+            <section class="skills">
+                Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptate omnis vel illum ad perferendis fuga
+                delectus doloribus voluptatum alias voluptatem minima, iusto, odit veritatis voluptates quis excepturi
+                quod distinctio soluta veniam quo. Repellendus neque blanditiis temporibus rerum assumenda sequi
+                commodi. Ad eveniet, ea beatae quisquam, reiciendis nemo, ipsum dolorum harum accusamus ullam sint. Modi
+                iusto molestiae beatae saepe dolore ut hic repudiandae necessitatibus alias consectetur ipsum ullam
+                inventore eum eos, laudantium sit ea? Harum consectetur cupiditate dolore sapiente dicta, labore hic
+                aliquid dolorum debitis obcaecati tempora. Vel enim distinctio, delectus sequi asperiores sed reiciendis
+                sunt eius pariatur, placeat dicta, incidunt debitis eos praesentium id labore quo at? Repellendus fuga
+                earum harum laborum culpa quisquam doloremque velit voluptates id illum quibusdam eius tempore, nostrum
+                distinctio animi odio cupiditate quaerat praesentium voluptas numquam neque perferendis. Porro quos
+                excepturi modi molestias voluptates veritatis nemo aspernatur aliquid ad aut repellendus minus,
+                asperiores suscipit magni harum provident ea magnam laudantium nihil autem fuga reiciendis, sapiente
+                reprehenderit! Similique quae corporis, porro possimus ab distinctio ea nihil id molestias nemo laborum
+                eligendi adipisci odit, itaque esse! Totam animi laboriosam quam, corrupti obcaecati maiores odio
+                temporibus suscipit placeat. Fugiat cum non laboriosam error ratione libero autem molestiae commodi?
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque laudantium optio repellat facere illo
+                aliquam nulla cum voluptas vel atque quo, dolorem fugiat error? Dolores obcaecati perspiciatis
+                voluptates sint, iusto dicta quam quis, eligendi ullam consequatur, numquam nobis laudantium cumque.
+                Quidem fugiat, nesciunt corrupti repellendus dolorem ad! Quia fuga expedita illum aspernatur odit,
+                soluta obcaecati quisquam blanditiis laudantium delectus ea vitae quaerat tempore nihil nulla veniam sed
+                voluptatibus fugit corporis. Eos reiciendis blanditiis velit ipsum illum aliquid obcaecati, eaque a id
+                cum minus beatae incidunt repudiandae, dolorem veritatis quas odio repellendus distinctio? Quisquam ad
+                id quis voluptatum ipsum? Tempore repellendus odio maiores? Adipisci vel, deleniti totam perferendis
+                repudiandae ab unde fugiat doloremque eveniet possimus fugit harum commodi veniam dicta ipsum, autem
+                numquam aliquid nesciunt. Numquam, ullam sed laudantium voluptate quasi tenetur. Deserunt repellendus
+                temporibus expedita possimus neque officiis laudantium veritatis alias eum consequuntur perspiciatis
+                nostrum quia fuga quaerat doloribus in ipsum explicabo, mollitia quae nihil. Fugiat temporibus vero
+                deserunt aliquam voluptatibus explicabo assumenda obcaecati quidem porro vel quos, dicta provident
+                labore laudantium, nobis quisquam nam commodi cum mollitia ipsum quae quibusdam culpa a! Fugiat quia,
+                eos ducimus iusto ipsum assumenda enim quo et at voluptatum vel consequuntur ut laborum architecto amet
+                tempora quasi a tenetur id officia, dolores explicabo. Ipsum cumque nesciunt sed vero. Fugit ea quas
+                cumque harum et aperiam soluta quasi aliquid facilis! Vero autem alias tempora aspernatur quaerat
+                suscipit odit a exercitationem eos cupiditate quidem molestiae, voluptate est quasi ad assumenda sunt
+                rem fugit maiores blanditiis itaque magnam magni? Cum debitis molestiae similique a excepturi earum
+                optio! Id vitae, architecto aspernatur fugiat, incidunt nesciunt sed ad illo, cumque sunt facere dicta
+                sequi adipisci quidem consectetur iste pariatur. Dignissimos nihil minus ratione, ducimus, vel, pariatur
+                id error fugiat ut nulla alias ea nemo obcaecati excepturi aperiam eum dolore?
+            </section>
+
+            <aside class="sidebar">
+                <section class="overView">
+                    <h3>Quick OverView</h3>
+                    <ul class="viewSkills">
+                        <li>
+                            <div class="description">
+                                <span>
+                                    <svg aria-hidden="true" class="icons skill-logo">
+                                        <use href="./Asset/sprite.svg#skill-icon"></use>
+                                    </svg>
+                                </span>
+                                <span>Skills</span>
+                            </div>
+                            <span>18</span>
+                        </li>
+                        <li>
+                            <div class="description">
+                                <span>
+                                    <svg aria-hidden="true" class="icons skill-logo">
+                                        <use href="./Asset/sprite.svg#skill-icon"></use>
+                                    </svg>
+                                </span>
+                                <span>Projects</span>
+                            </div>
+                            <span>5</span>
+                        </li>
+                        <li>
+                            <div class="description">
+                                <span>
+                                    <svg aria-hidden="true" class="icons skill-logo">
+                                    <use href="./Asset/sprite.svg#skill-icon"></use>
+                                </svg>
+                            </span>
+                                <span>Concepts</span>
+                            </div>
+                            <span>32</span>
+                        </li>
+                        <li>
+                            <div class="description">
+                                <span>
+                                    <svg aria-hidden="true" class="icons skill-logo">
+                                    <use href="./Asset/sprite.svg#skill-icon"></use>
+                                </svg>
+                            </span>
+                                <span>Evidence</span>
+                            </div>
+                            <span>45</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="graphs">
+                    <div class="graph-head">
+                        <h3>Skills Graphs</h3>
+                        <span>View Full Graph
+                            <svg aria-label="more" class="arr-logo">
+                                <use href="./Asset/sprite.svg#arrow-icon"></use>
+                            </svg>
+                        </span>
+                    </div>
+                    <div class="graph-area">
+                        <div class="circle c1">1</div>
+                        <div class="circle c2">2</div>
+                        <div class="circle c3">3</div>
+                        <div class="circle c4">4</div>
+                        <div class="circle c5">5</div>
+                        <div class="circle c6">6</div>
+                        <div class="circle c7">7</div>
+                        <div class="circle c8">8</div>
+                        <div class="circle c9">9</div>
+                    </div>
+                </section>
+
+                <section class="journey">
+                    <div class="journey-head">
+                        <h3>Learning Journery</h3>
+                        <span>View Journery
+                            <svg aria-label="more" class="arr-logo">
+                                <use href="./Asset/sprite.svg#arrow-icon"></use>
+                            </svg>
+                        </span>
+                    </div>
+                    <div class="activity">
+Lorem ipsum dolor sit, amet consectetur adipisicing elit. At qui odit voluptatem accusantium aut vel dolore nemo atque facere corrupti. Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa minus maxime in natus aliquam reprehenderit non ullam ex quibusdam, ipsum mollitia cumque odio? Quae, explicabo ad? Cum ad, accusamus id eaque deleniti temporibus eum at excepturi veniam omnis veritatis, vel maiores facere adipisci sed. Nulla quo exercitationem dolorem at pariatur cumque enim porro iure aliquid temporibus expedita libero minima beatae delectus sunt, ullam esse eaque magnam aut ad quia voluptatum ut eius harum? Distinctio illum laborum, ducimus corporis ipsum nulla fugiat inventore numquam repudiandae sapiente natus eum harum quo deleniti quos aperiam molestias. Assumenda rerum incidunt consequatur est voluptates voluptas dolor accusantium quidem facere animi? Laudantium quasi cupiditate obcaecati. Quo omnis eveniet nesciunt sed laborum necessitatibus veniam dolores est eius, nemo nihil, ea laudantium. Ipsam quae fugiat recusandae esse consectetur ut minus iure fugit, cumque earum modi eligendi nam mollitia architecto natus nulla, vero vitae eius? Ullam perferendis veniam, quisquam nostrum velit recusandae necessitatibus eligendi voluptates? Consectetur modi nisi ipsa. Unde ut at minus enim voluptates repellat, sint, illum esse accusantium saepe id et consectetur animi nostrum, atque temporibus? Amet hic tempora voluptatum. Rem odit aspernatur sapiente amet impedit sit vel, pariatur, voluptas qui culpa unde porro! Error, atque repellendus?
+                    </div>
+                </section>
+            </aside>
+        </main>
     </div>
 </body>
 
